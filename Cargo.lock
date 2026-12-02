@@ -328,9 +328,9 @@ dependencies = [
 
 [[package]]
 name = "brewless-laravel"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "887048b68e08578331fdc7724ee7532855dec5cd545ac1b6bef1cb5cc3dfe882"
+checksum = "f7430960c828224f0591478e608f2791d60c6eba3158940abe74beb0ba3aa8ab"
 dependencies = [
  "hmac",
  "laravel-rust",
