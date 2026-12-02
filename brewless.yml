@@ -1,0 +1,19 @@
+# A Laravel for Rust application on Brewless. No secrets belong in this file.
+# The deploy button leaves `organisation` and `application` out and puts yours in their place.
+framework: laravel-rust
+
+release:
+  - 'migrate --force'
+
+environments:
+  production:
+    kind: production
+    web:
+      memory: 512
+      cpu: 500
+      min: 0
+      max: 2
+    database: laravel-rust-example
+    scheduler: true
+    edge:
+      cache: 1h
